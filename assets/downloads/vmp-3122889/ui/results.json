@@ -1,0 +1,77 @@
+{
+  "status": "PASS",
+  "apk_sha256": "9cbbf4088a970245cc643e1f05af4dd23258e0b913c645027bec640ca3935f7e",
+  "method": "installed APK hash checked; actual EditText entry and verification button; result XML and screenshots; same process before/after click",
+  "devices": [
+    {
+      "name": "Android arm64 emulator",
+      "android": "16",
+      "sdk": "36",
+      "installed_apk_sha256": "9cbbf4088a970245cc643e1f05af4dd23258e0b913c645027bec640ca3935f7e",
+      "cases": [
+        {
+          "name": "correct",
+          "input": "vmp2026arm64keyx",
+          "status": "正确！注册码验证通过。",
+          "input_verified": true,
+          "process_survived": true,
+          "screenshot_sha256": "78d8fad7c058d346206c7a2d73aefa36df527d0206af18c1600ed151293ccd41",
+          "screenshot": "emulator-correct.png"
+        },
+        {
+          "name": "wrong",
+          "input": "wrongkey12345678",
+          "status": "注册码错误，再试一次。",
+          "input_verified": true,
+          "process_survived": true,
+          "screenshot_sha256": "bed4712675eba10ddbdab457b04bb19c898f11ea4c8bce033dbdd1e81c9b3122",
+          "screenshot": "emulator-wrong.png"
+        },
+        {
+          "name": "short",
+          "input": "short",
+          "status": "注册码错误，再试一次。",
+          "input_verified": true,
+          "process_survived": true,
+          "screenshot_sha256": "50be8fd789084e109e5ec2d0e285a8dfd42160aa6130e3721d49708aacd6efd7",
+          "screenshot": "emulator-short.png"
+        }
+      ]
+    },
+    {
+      "name": "Pixel 9",
+      "android": "14",
+      "sdk": "34",
+      "installed_apk_sha256": "9cbbf4088a970245cc643e1f05af4dd23258e0b913c645027bec640ca3935f7e",
+      "cases": [
+        {
+          "name": "correct",
+          "input": "vmp2026arm64keyx",
+          "status": "正确！注册码验证通过。",
+          "input_verified": true,
+          "process_survived": true,
+          "screenshot_sha256": "4451d647205e8c505e6acf29d89582319159d35534a7a9b17d82aab8908aacb8",
+          "screenshot": "pixel9-correct.png"
+        },
+        {
+          "name": "wrong",
+          "input": "wrongkey12345678",
+          "status": "注册码错误，再试一次。",
+          "input_verified": true,
+          "process_survived": true,
+          "screenshot_sha256": "a74cc96e419ac59183de94f734354fbbdb4cbb89936419b4a4b96024060ae9b6",
+          "screenshot": "pixel9-wrong.png"
+        },
+        {
+          "name": "short",
+          "input": "short",
+          "status": "注册码错误，再试一次。",
+          "input_verified": true,
+          "process_survived": true,
+          "screenshot_sha256": "043caad0932293a2508c793dfb4421c26c6cce3ffc81baa84fb883ffa32dd6d7",
+          "screenshot": "pixel9-short.png"
+        }
+      ]
+    }
+  ]
+}

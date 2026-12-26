@@ -1,0 +1,42 @@
+{
+  "reference_version": "VMProtect Ultimate 3.12.0 build 2889",
+  "documentation_sync": {
+    "revision": "full-technical-20261226-121026",
+    "article_title": "AI 时代的端上代码保护：从 VMP 逆向实测到可信执行芯片设想",
+    "article": "/2026/12/21/vmprotect-312-ultra-reverse/",
+    "article_sha256": "48b15ceef9187fdc76d99adc3578472f42190f1710c4fa8bf65834b0086f68c4",
+    "native_ui_reexecuted": false,
+    "manifest_scope": "all archive files except MANIFEST.json itself"
+  },
+  "ui_verification": {
+    "status": "PASS",
+    "apk_sha256": "9cbbf4088a970245cc643e1f05af4dd23258e0b913c645027bec640ca3935f7e",
+    "results": "ui/results.json",
+    "devices": 2,
+    "cases_per_device": 3
+  },
+  "artifacts": [
+    {
+      "file": "analysis-samples.zip",
+      "bytes": 17915970,
+      "sha256": "bba47070ddebd4151c64a82d9b94c9c7b655213aed94411ad877691767b18174",
+      "entries": 9
+    },
+    {
+      "file": "demo-v2.zip",
+      "bytes": 1121072,
+      "sha256": "5667de096f87d3ed21a63804e07f47f4519c2f2c68f13836cdb60fc0ebfcc6b4",
+      "entries": 83
+    },
+    {
+      "file": "CrackMe-vmp.apk",
+      "bytes": 49650,
+      "sha256": "9cbbf4088a970245cc643e1f05af4dd23258e0b913c645027bec640ca3935f7e"
+    },
+    {
+      "file": "README.md",
+      "bytes": 2198,
+      "sha256": "db72d6c7d1701298095ecc73f8a95fedf8132d3672ae8f9a5ff4a08fdc516fda"
+    }
+  ]
+}
